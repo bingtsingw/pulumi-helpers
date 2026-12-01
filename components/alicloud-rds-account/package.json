@@ -34,7 +34,7 @@
   "dependencies": {
     "@pulumi-helpers/component-random-password": "workspace:^",
     "@pulumi-helpers/component-random-suffix": "workspace:^",
-    "@pulumi/alicloud": "^3.94.0",
+    "@pulumi/alicloud": "^4.0.1",
     "es-toolkit": "^1.44.0"
   },
   "devDependencies": {
