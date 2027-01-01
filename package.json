@@ -21,7 +21,7 @@
   },
   "devDependencies": {
     "@types/bun": "1.4.2",
-    "@types/node": "24.13.3",
+    "@types/node": "26.6.12",
     "@xstools-dev/cli-toolkit": "0.3.0",
     "@xstools-dev/config-ts": "0.2.0",
     "typescript": "5.8.3",
